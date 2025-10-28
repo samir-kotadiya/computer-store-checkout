@@ -1,0 +1,23 @@
+{
+    "name": "checkout-system",
+    "version": "1.0.0",
+    "description": "Checkout system for Zeller computer store with flexible pricing rules (TypeScript)",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "test": "ts-node test/checkout.test.ts"
+    },
+    "keywords": [
+        "checkout",
+        "typescript",
+        "pricing-rules"
+    ],
+    "author": "Samir K",
+    "license": "MIT",
+    "devDependencies": {
+        "typescript": "^5.6.3",
+        "ts-node": "^10.9.2",
+        "@types/node": "^20.11.25"
+    }
+}
